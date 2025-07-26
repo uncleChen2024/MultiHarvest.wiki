@@ -432,5 +432,3 @@ java -Dfile.encoding=UTF-8 -jar spigot.jar
 4.  使用 `/mh reload` 命令重新加载配置
 
     Use the `/mh reload` command to reload the configuration
-
-> （注：文档部分内容可能由 AI 生成）
